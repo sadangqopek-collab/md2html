@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md2html"
+version = "1.0.0"
+description = "Markdown to HTML Converter CLI tool"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = [
+    "markdown>=3.4",
+]
+
+[project.scripts]
+md2html = "md2html:main"
+
+[tool.setuptools]
+py-modules = ["md2html"]
